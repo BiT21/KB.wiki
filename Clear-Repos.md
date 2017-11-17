@@ -1,5 +1,10 @@
 # PowerShell command to clear Visual Studio Git Repos 
-The goal of this PowerShell command is help to reduce the size of a Visual studio project local repo clone.
+The goal of this PowerShell command is help to reduce the size of a Visual studio project local repo clone as an evolution [JamesMontemagno blog post](https://montemagno.com/easily-clean-bin-obj-folders/)
+
+## Install instructions
+All PowerShell consoles has a `$Profile` file that is executed on start.
+`$home\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1`
+Create this file and copy the following code into it. 
 ``` powshell
 <#
     .SYNOPSIS
@@ -41,11 +46,7 @@ param (
      
 }
 ```
-
-## Install instructions
-All PowerShell consoles has a `$Profile` file that is executed on start.
-`$home\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1`
-Create this file and copy the code above in it. Next time you start a PowerShell command you will have `Clear-Repos` cmdlet available.
+Next time you start a PowerShell command you will have `Clear-Repos` cmdlet available.
 
 ```
 PS C:\Users\raulg> gcm Clear-Repos
@@ -55,6 +56,35 @@ CommandType     Name                                               Version    So
 Function        Clear-Repos
 ```
 
+# CommandLet Parameters
+For parameter details check commandlet help
+```
+PS C:\code\github\bit21> help Clear-Repos
+
+NAME
+    Clear-Repos
+
+SYNOPSIS
+    Help find and clean the bin/obj folders from VisualStudio project repos tree.
+
+
+SYNTAX
+    Clear-Repos [-Path] <String> [-Commit] [<CommonParameters>]
+
+
+DESCRIPTION
+    Find the bin/obj folders from a repos tree. Display how much space will be cleared and make the clean.
+
+
+RELATED LINKS
+    https://montemagno.com/easily-clean-bin-obj-folders/
+
+REMARKS
+    To see the examples, type: "get-help Clear-Repos -examples".
+    For more information, type: "get-help Clear-Repos -detailed".
+    For technical information, type: "get-help Clear-Repos -full".
+    For online help, type: "get-help Clear-Repos -online"
+```
 ## Run the Commandlet
 Run the commandlet and specify the root folder of your Visual Studio solution and the output will show all the `bin` and `obj` folders in the solution with the calculated size of them. Running from the root folder will allow to use the `.` as root folder parameter.
 
