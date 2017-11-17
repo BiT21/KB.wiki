@@ -1,4 +1,4 @@
-# Powershell command to clear VisualStudio Git Repos 
+# PowerShell command to clear Visual Studio Git Repos 
 The goal of this PowerShell command is help to reduce the size of a Visual studio project
 ``` powshell
 <#
@@ -43,7 +43,7 @@ param (
 ```
 
 ## Install instructions
-All Powershell consoles has a `$Profile` file that is executed on start.
+All PowerShell consoles has a `$Profile` file that is executed on start.
 `$home\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1`
 Create this file and copy the code above in it. Next time you start a PowerShell command you will have `Clear-Repos` cmdlet available.
 
@@ -111,6 +111,3 @@ PS C:\code\github\bit21\FileServicePlugin> Clear-Repos .
 PS C:\code\github\bit21\FileServicePlugin>
 ```
 Hope it's useful.
-
-
-
