@@ -1,5 +1,5 @@
 # PowerShell command to clear Visual Studio Git Repos 
-The goal of this PowerShell command is help to reduce the size of a Visual studio project
+The goal of this PowerShell command is help to reduce the size of a Visual studio project local repo clone.
 ``` powshell
 <#
     .SYNOPSIS
